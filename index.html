@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>San Valentín</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Corazones decorativos (NO bloquean clicks) -->
+  <div class="hearts" aria-hidden="true">
+    <span>❤️</span><span>💖</span><span>💕</span><span>💘</span><span>❤️</span><span>💗</span>
+  </div>
+
+  <main class="wrap">
+    <section class="card">
+
+      <!-- brillo decorativo dentro de la card -->
+      <div class="card-glow" aria-hidden="true"></div>
+
+      <!-- STEP 1 -->
+      <div id="step1" class="step">
+        <h1 class="title">¿Quieres ser mi San Valentín?</h1>
+
+        <div class="buttons">
+          <button class="btn yes" id="btnYes1" type="button">Sí</button>
+          <button class="btn no" id="btnNo1" type="button">No</button>
+        </div>
+
+        <!-- Foto centrada debajo de las opciones -->
+        <div class="single-photo">
+          <!-- Cambia esta ruta a tu foto -->
+          <img src="images/imagen5.jpeg" alt="Foto San Valentín" loading="lazy">
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div id="step2" class="step hidden">
+        <h1 class="title">¿Estás segura?</h1>
+        <div class="buttons">
+          <button class="btn yes" id="btnYes2" type="button">Sí</button>
+          <button class="btn no" id="btnNo2" type="button">No</button>
+        </div>
+      </div>
+
+      <!-- FINAL YES -->
+      <div id="finalYes" class="step hidden">
+        <h1 class="title">Jeje te quiero</h1>
+        <p class="subtitle">💘</p>
+
+        <div class="photos">
+          <img src="images/imagen1.jpeg" alt="Foto 1" loading="lazy">
+          <img src="images/imagen2.jpeg" alt="Foto 2" loading="lazy">
+          <img src="images/imagen3.jpeg" alt="Foto 3" loading="lazy">
+          <img src="images/imagen4.jpeg" alt="Foto 4" loading="lazy">
+        </div>
+      </div>
+
+      <!-- FINAL NO -->
+      <div id="finalNo" class="step hidden">
+        <h1 class="title small">
+          Eres malísima, pero sí vas a ser mi San Valentín, te aguantas.
+        </h1>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
